@@ -8,7 +8,7 @@
     "email": "support@thedrylab.com",
     "url": "https://thedrylab.com"
   },
-  "homepage": "https://docs.thedrylab.com/mcp",
+  "homepage": "https://docs.thedrylab.com/drylab-mcp",
   "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
   "license": "MIT",
   "keywords": ["bioinformatics", "genomics", "rna-seq", "single-cell", "protein", "research", "data-analysis", "drylab"],

@@ -20,7 +20,7 @@ The first time a Drylab tool runs, your browser opens the Drylab sign-in. Drylab
 | VS Code (Copilot agent mode) | Command palette > MCP: Add Server > HTTP, URL `https://mcp.thedrylab.com/mcp` |
 | Antigravity | Install from the MCP Store, or `agy plugin install https://github.com/Drylab-AI/drylab-mcp-plugin` |
 
-Settings > Drylab MCP in the Drylab app shows the exact step for each app and confirms when it is connected.
+Settings > Drylab MCP in the Drylab app shows the exact step for each app and confirms when it is connected. Step-by-step guide with screenshots: https://docs.thedrylab.com/drylab-mcp/connect-an-app
 
 ## What the app can use
 
@@ -71,7 +71,7 @@ Drylab needs an account. Marketplace reviewers can ask for a free reviewer accou
 
 ## Support
 
-support@thedrylab.com · https://docs.thedrylab.com/mcp
+support@thedrylab.com · https://docs.thedrylab.com/drylab-mcp
 
 ## License
 
