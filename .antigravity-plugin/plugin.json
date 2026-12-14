@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "drylab",
+  "displayName": "Drylab",
+  "version": "1.0.0",
+  "description": "Run Drylab bioinformatics analyses from Antigravity: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Analyse my counts.csv in Drylab and find differentially expressed genes",
+    "List my Drylab projects and recent analyses",
+    "Run samtools faidx on my FASTA file in Drylab Storage"
+  ],
+  "author": { "name": "Drylab", "url": "https://thedrylab.com" },
+  "homepage": "https://docs.thedrylab.com/mcp",
+  "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
+  "license": "MIT",
+  "keywords": ["bioinformatics", "genomics", "rna-seq", "single-cell", "protein", "research", "drylab"]
+}

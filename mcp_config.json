@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "drylab": {
+      "serverUrl": "https://mcp.thedrylab.com/mcp"
+    }
+  }
+}

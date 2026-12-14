@@ -1,0 +1,78 @@
+# Drylab for AI apps
+
+Use your [Drylab](https://thedrylab.com) account from Claude, ChatGPT, Codex, Cursor, VS Code and Antigravity. Start Drylab analyses from your AI app's chat, follow them as they run, approve their plans, work with files in your Drylab Storage, and run accelerated tools.
+
+Server URL: `https://mcp.thedrylab.com/mcp` (remote, Streamable HTTP, OAuth sign-in). Nothing to install.
+
+This repository holds only the plugin packages that point at that URL. It contains no server code and no secrets.
+
+## Connect
+
+The first time a Drylab tool runs, your browser opens the Drylab sign-in. Drylab then shows what the app is asking for: you turn each module on or off and select Allow.
+
+| App | How |
+|---|---|
+| Claude (web, desktop) | Settings > Connectors > Add custom connector, URL `https://mcp.thedrylab.com/mcp` |
+| Claude Code | `claude mcp add --transport http drylab https://mcp.thedrylab.com/mcp` |
+| ChatGPT | Settings > Apps > Drylab (or Developer mode > add `https://mcp.thedrylab.com/mcp`) |
+| Codex CLI | `codex mcp add drylab --url https://mcp.thedrylab.com/mcp`, then `codex mcp login drylab` |
+| Cursor | Install from the Cursor Marketplace, or add `{"mcpServers": {"drylab": {"url": "https://mcp.thedrylab.com/mcp"}}}` to `~/.cursor/mcp.json` |
+| VS Code (Copilot agent mode) | Command palette > MCP: Add Server > HTTP, URL `https://mcp.thedrylab.com/mcp` |
+| Antigravity | Install from the MCP Store, or `agy plugin install https://github.com/Drylab-AI/drylab-mcp-plugin` |
+
+Settings > Drylab MCP in the Drylab app shows the exact step for each app and confirms when it is connected.
+
+## What the app can use
+
+You choose these on the Drylab sign-in page. Only Account and projects is required.
+
+| Module | What it allows | Credits |
+|---|---|---|
+| Account and projects | See your name, plan, projects, chats and accelerated-tool jobs | No |
+| Vault | Read, upload and download files in your Drylab Storage | No |
+| Chats | Start Drylab chats, reply, steer or stop them, and answer their plan and question cards | Yes, same as in the Drylab app |
+| Accelerated tools | Run tools such as samtools or Boltz-2 and cancel their jobs | Yes, per run |
+
+To change or remove an app's access, open Drylab > Settings > Drylab MCP, select the app, and choose Change or Disconnect. A change applies on the app's next call.
+
+## Tools
+
+| Group | Tools |
+|---|---|
+| Account | `whoami`, `project_list`, `project_create`, `usage_get`, `machine_list` |
+| Chats | `chat_list`, `chat_search`, `chat_get`, `chat_start`, `chat_send`, `chat_watch`, `chat_steer`, `chat_stop`, `chat_files` |
+| Cards | `plan_respond`, `question_answer`, `decision_submit`, `step_review` |
+| Storage | `vault_list`, `vault_search`, `vault_read`, `vault_upload_init`, `vault_upload_complete`, `vault_download_url` |
+| Resources | `resource_search`, `resource_get` |
+| Accelerated tools | `tool_search`, `tool_schema`, `tool_run`, `job_list`, `job_get`, `job_cancel` |
+
+Every tool has a title and is marked read-only, write, or destructive (tools that spend credits are marked destructive, so your app asks before running them).
+
+## Example prompts
+
+- "Use Drylab to analyse my counts.csv and find differentially expressed genes."
+- "List my Drylab projects and the analyses I ran this week."
+- "Upload results.csv to my Tumor RNA-seq project in Drylab."
+- "Run samtools faidx on my FASTA file in Drylab Storage and show the index."
+
+## Privacy and security
+
+- Your AI app never receives your Drylab password. It gets a token for the modules you allowed, bound to this server, valid for 1 hour and refreshed while connected.
+- The MCP server stores nothing about your requests. Files and chats stay in your Drylab account.
+- Text from your files and chats is marked as data, not instructions, when it is returned to the AI app.
+- Drylab does not use data accessed through AI apps to train models.
+
+Privacy policy: https://thedrylab.com/privacy-policy
+Terms of service: https://thedrylab.com/terms
+
+## For reviewers
+
+Drylab needs an account. Marketplace reviewers can ask for a free reviewer account with credits at support@thedrylab.com, or use the one given in the submission form.
+
+## Support
+
+support@thedrylab.com · https://docs.thedrylab.com/mcp
+
+## License
+
+MIT, see [LICENSE](LICENSE). This license covers the files in this repository only, not the Drylab service.

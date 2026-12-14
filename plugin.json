@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "drylab",
+  "version": "1.0.0",
+  "description": "Run Drylab bioinformatics analyses from your AI app: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
+  "author": {
+    "name": "Drylab",
+    "email": "support@thedrylab.com",
+    "url": "https://thedrylab.com"
+  },
+  "homepage": "https://docs.thedrylab.com/mcp",
+  "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
+  "license": "MIT",
+  "keywords": ["bioinformatics", "genomics", "rna-seq", "single-cell", "protein", "research", "data-analysis", "drylab"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Drylab",
+        "shortDescription": "Bioinformatics analyses, files and tools from your Drylab account",
+        "longDescription": "Drylab is an AI research workspace for biology. Connect it to start Drylab analyses from chat, follow them as they run, approve or change their plans, read and upload files in your Drylab Storage, and run accelerated tools like samtools or Boltz-2. You choose what the app can use when you sign in, and you can change or disconnect it anytime in Drylab Settings.",
+        "developerName": "Drylab",
+        "category": "Research",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://thedrylab.com",
+        "privacyPolicyURL": "https://thedrylab.com/privacy-policy",
+        "termsOfServiceURL": "https://thedrylab.com/terms",
+        "defaultPrompt": [
+          "Use Drylab to analyse my counts.csv and find differentially expressed genes.",
+          "Use Drylab to list my projects and recent analyses.",
+          "Use Drylab to run samtools faidx on my FASTA file in Storage."
+        ],
+        "brandColor": "#009D51",
+        "composerIcon": "./assets/logo-128.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
