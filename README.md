@@ -28,8 +28,8 @@ You choose these on the Drylab sign-in page. Only Account and projects is requir
 
 | Module | What it allows | Credits |
 |---|---|---|
-| Account and projects | See your name, plan, projects, chats and accelerated-tool jobs | No |
-| Vault | Read, upload and download files in your Drylab Storage | No |
+| Account and projects | See your name, plan, credits, projects, chats and job status, and find files by name | No |
+| Vault | Open, read, upload and download files in your Drylab Storage (without it, the app can find files by name only) | No |
 | Chats | Start Drylab chats, reply, steer or stop them, and answer their plan and question cards | Yes, same as in the Drylab app |
 | Accelerated tools | Run tools such as samtools or Boltz-2 and cancel their jobs | Yes, per run |
 
@@ -57,10 +57,11 @@ Every tool has a title and is marked read-only, write, or destructive (tools tha
 
 ## Privacy and security
 
-- Your AI app never receives your Drylab password. It gets a token for the modules you allowed, bound to this server, valid for 1 hour and refreshed while connected.
-- The MCP server stores nothing about your requests. Files and chats stay in your Drylab account.
+- Your Drylab password is never shared with the app: you sign in on the Drylab website. The app gets a sign-in token that works only with the Drylab MCP server and only for the modules you allowed. Each token lasts one hour and renews automatically while the app stays connected; an app unused for 30 days must sign in again. Disconnecting stops its access on its next request.
+- The MCP server keeps no copy of your files or chats. It logs each request (time, tool, result and reference ids, never what you or the app typed) for 30 days to run and secure the service.
 - Text from your files and chats is marked as data, not instructions, when it is returned to the AI app.
-- Drylab does not use data accessed through AI apps to train models.
+- Drylab does not use data accessed through AI apps to train AI models, and does not sell it.
+- Never send patient-identifying health information through a connected AI app.
 
 Privacy policy: https://thedrylab.com/privacy-policy
 Terms of service: https://thedrylab.com/terms
