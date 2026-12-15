@@ -4,6 +4,7 @@
   "description": "Run Drylab bioinformatics analyses from Claude: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
   "author": { "name": "Drylab", "email": "support@thedrylab.com", "url": "https://thedrylab.com" },
   "homepage": "https://docs.thedrylab.com/drylab-mcp",
+  "privacyPolicyUrl": "https://thedrylab.com/privacy-policy",
   "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
   "license": "MIT",
   "keywords": ["bioinformatics", "genomics", "rna-seq", "single-cell", "protein", "research", "drylab"]
