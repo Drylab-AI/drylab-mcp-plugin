@@ -17,7 +17,7 @@ The first time a Drylab tool runs, your browser opens the Drylab sign-in. Drylab
 | ChatGPT | Settings > Apps > Drylab (or Developer mode > add `https://mcp.thedrylab.com/mcp`) |
 | Codex CLI | `codex mcp add drylab --url https://mcp.thedrylab.com/mcp`, then `codex mcp login drylab` |
 | Cursor | Install from the Cursor Marketplace, or add `{"mcpServers": {"drylab": {"url": "https://mcp.thedrylab.com/mcp"}}}` to `~/.cursor/mcp.json` |
-| VS Code (Copilot agent mode) | Command palette > MCP: Add Server > HTTP, URL `https://mcp.thedrylab.com/mcp` |
+| VS Code (Copilot agent mode) | One-click official MCP Registry install: `vscode:mcp/by-name/com.thedrylab/drylab` (or Command palette > MCP: Add Server > HTTP, URL `https://mcp.thedrylab.com/mcp`) |
 | Antigravity | Install from the MCP Store, or `agy plugin install https://github.com/Drylab-AI/drylab-mcp-plugin` |
 
 Settings > Drylab MCP in the Drylab app shows the exact step for each app and confirms when it is connected. Step-by-step guide with screenshots: https://docs.thedrylab.com/drylab-mcp/connect-an-app
