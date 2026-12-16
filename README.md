@@ -12,7 +12,7 @@ The first time a Drylab tool runs, your browser opens the Drylab sign-in. Drylab
 
 | App | How |
 |---|---|
-| Claude (web, desktop) | Settings > Connectors > Add custom connector, URL `https://mcp.thedrylab.com/mcp` |
+| Claude (web, desktop) | One-click official Claude Directory install: https://claude.ai/plugins/id/plugin_01ANhvfdxkF8EEkm2RyRhicN (or Settings > Connectors > Add custom connector, URL `https://mcp.thedrylab.com/mcp`) |
 | Claude Code | `claude mcp add --transport http drylab https://mcp.thedrylab.com/mcp` |
 | ChatGPT | Settings > Apps > Drylab (or Developer mode > add `https://mcp.thedrylab.com/mcp`) |
 | Codex CLI | `codex mcp add drylab --url https://mcp.thedrylab.com/mcp`, then `codex mcp login drylab` |
