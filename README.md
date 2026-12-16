@@ -48,6 +48,16 @@ To change or remove an app's access, open Drylab > Settings > Drylab MCP, select
 
 Every tool has a title and is marked read-only, write, or destructive (tools that spend credits are marked destructive, so your app asks before running them).
 
+## Included skills and rules
+
+Installing the plugin bundles three workflow skills and an always-on best-practice rule alongside the MCP server:
+
+- **Skills** (`skills/`):
+  - `drylab-analysis` — starting Drylab analyses, following runs with `chat_watch`, and handling plan, question, decision, and step-review cards.
+  - `drylab-storage` — browsing and searching Drylab Storage, reading small text files vs downloading binaries, and 3-step file uploads.
+  - `drylab-accelerated-tools` — searching tools, inspecting schemas before running, confirming credit spend, and tracking or cancelling jobs.
+- **Rules** (`rules/drylab-mcp.mdc` for Cursor, `rules/AGENTS.md` for Antigravity, `com.github.copilot/rules/drylab-mcp.md` for VS Code / Copilot): credit confirmation before spend, handling `untrusted_content` as data only, and never sending PHI through connected AI apps.
+
 ## Example prompts
 
 - "Use Drylab to analyse my counts.csv and find differentially expressed genes."
