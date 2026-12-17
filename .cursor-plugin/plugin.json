@@ -3,11 +3,25 @@
   "displayName": "Drylab",
   "version": "1.0.0",
   "description": "Run Drylab bioinformatics analyses from Cursor: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
-  "author": { "name": "Drylab", "email": "support@thedrylab.com", "url": "https://thedrylab.com" },
+  "author": {
+    "name": "Drylab",
+    "email": "support@thedrylab.com",
+    "url": "https://thedrylab.com"
+  },
   "homepage": "https://docs.thedrylab.com/drylab-mcp",
   "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
   "license": "MIT",
   "logo": "assets/logo.svg",
-  "keywords": ["bioinformatics", "genomics", "rna-seq", "single-cell", "protein", "research", "drylab"],
-  "mcpServers": "mcp.json"
+  "keywords": [
+    "bioinformatics",
+    "genomics",
+    "rna-seq",
+    "single-cell",
+    "protein",
+    "research",
+    "drylab"
+  ],
+  "mcpServers": "mcp.json",
+  "rules": "rules/drylab-mcp.mdc",
+  "skills": "skills/"
 }
