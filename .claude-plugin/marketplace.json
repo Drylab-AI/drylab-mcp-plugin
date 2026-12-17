@@ -1,0 +1,24 @@
+{
+  "name": "drylab",
+  "description": "Official Drylab plugin for bioinformatics analyses, Drylab Storage, and accelerated tools.",
+  "owner": {
+    "name": "Drylab",
+    "email": "support@thedrylab.com"
+  },
+  "plugins": [
+    {
+      "name": "drylab",
+      "source": "./",
+      "description": "Run Drylab bioinformatics analyses from Claude: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Drylab",
+        "email": "support@thedrylab.com"
+      },
+      "homepage": "https://docs.thedrylab.com/drylab-mcp",
+      "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
+      "license": "MIT",
+      "category": "research"
+    }
+  ]
+}
