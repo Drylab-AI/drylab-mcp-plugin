@@ -1,0 +1,38 @@
+{
+  "name": "drylab",
+  "owner": {
+    "name": "Drylab",
+    "email": "support@thedrylab.com"
+  },
+  "metadata": {
+    "description": "Official Drylab plugin for bioinformatics analyses, Drylab Storage, and accelerated tools.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "drylab",
+      "description": "Run Drylab bioinformatics analyses from your AI app: start and steer Drylab chats, approve plans, read and upload files in your Drylab Storage, and run accelerated tools.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": {
+        "name": "Drylab",
+        "email": "support@thedrylab.com",
+        "url": "https://thedrylab.com"
+      },
+      "homepage": "https://docs.thedrylab.com/drylab-mcp",
+      "repository": "https://github.com/Drylab-AI/drylab-mcp-plugin",
+      "license": "MIT",
+      "keywords": [
+        "bioinformatics",
+        "genomics",
+        "rna-seq",
+        "single-cell",
+        "protein",
+        "research",
+        "data-analysis",
+        "drylab"
+      ],
+      "category": "Research"
+    }
+  ]
+}
