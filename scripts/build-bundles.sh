@@ -10,7 +10,9 @@ cp .antigravity-plugin/plugin.json dist/drylab-antigravity/plugin.json
 cp mcp_config.json README.md LICENSE dist/drylab-antigravity/
 cp -r assets skills dist/drylab-antigravity/
 cp rules/AGENTS.md dist/drylab-antigravity/rules/AGENTS.md
-cp plugin.json mcp.json README.md LICENSE dist/drylab-openai/
+cp plugin.json README.md LICENSE dist/drylab-openai/
+# OpenAI needs the com.openai auth extension; Copilot/VS Code reject unknown fields in the root mcp.json.
+cp openai/mcp.json dist/drylab-openai/mcp.json
 cp -r assets skills dist/drylab-openai/
 (cd dist && zip -qr drylab-antigravity.zip drylab-antigravity && cd drylab-openai && zip -qr ../drylab-openai.zip .)
 if command -v agy >/dev/null; then agy plugin validate --strict dist/drylab-antigravity; fi

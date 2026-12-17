@@ -1,6 +1,6 @@
 ---
 description: Best practices and safety guardrails when using the Drylab MCP server (projects, chats, Storage/Vault, and accelerated bioinformatics tools).
-alwaysApply: false
+alwaysApply: true
 ---
 
 # Drylab MCP Guardrails

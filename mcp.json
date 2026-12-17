@@ -3,19 +3,7 @@
   "mcpServers": {
     "drylab": {
       "type": "streamable-http",
-      "url": "https://mcp.thedrylab.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "authorizationUrl": "https://mcp.thedrylab.com/oauth/authorize",
-            "tokenUrl": "https://mcp.thedrylab.com/oauth/token",
-            "registrationUrl": "https://mcp.thedrylab.com/oauth/register",
-            "client": { "mode": "dcr" },
-            "baseScopes": ["drylab.read"]
-          }
-        }
-      }
+      "url": "https://mcp.thedrylab.com/mcp"
     }
   }
 }
